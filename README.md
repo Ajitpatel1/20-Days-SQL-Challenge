@@ -22,3 +22,24 @@
 Completed all 10 practice questions.
 
 **Day 01 Status: Completed**
+
+
+
+
+## Day 02 – Filtering Rows with WHERE
+
+**Focus:** SQL WHERE Clause, Comparison Operators, AND, OR, NOT
+
+### Topics Practiced
+- Filtering records using WHERE
+- Comparison operators
+- Combining multiple conditions using AND and OR
+- Using IN() for multiple values
+- Excluding records using <>
+- Handling NULL values
+- Filtering records based on dates
+
+### Practice Summary
+Completed 10 SQL queries using employee, customer, product, and order datasets.
+
+**Status:** Completed – 10/10 Questions
