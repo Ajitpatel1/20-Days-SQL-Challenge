@@ -43,3 +43,37 @@ Completed all 10 practice questions.
 Completed 10 SQL queries using employee, customer, product, and order datasets.
 
 **Status:** Completed – 10/10 Questions
+
+
+
+
+# Day 03 – IN, BETWEEN, LIKE and NULL
+
+**20 Days SQL Challenge | SQL Practice Series**
+
+## Topics Covered
+- IN and NOT IN operators
+- BETWEEN operator
+- LIKE operator and wildcards
+- IS NULL and IS NOT NULL
+- Date range filtering
+- Combining multiple conditions using AND
+
+## Practice Questions
+Completed 10 SQL queries based on employee, product, customer, and order datasets.
+
+## Key Learnings
+- Filtering records using multiple values with IN.
+- Excluding specific categories using NOT IN.
+- Finding records within a specified range using BETWEEN.
+- Searching text patterns using LIKE.
+- Handling missing values using NULL conditions.
+- Filtering records for a complete calendar year using date ranges.
+
+## Practical Application
+These SQL concepts are useful in business reporting, customer analysis, employee management, product filtering, and order analysis.
+
+**Status:** Completed – 10/10 Questions Correct.
+
+**Challenge:** 20 Days SQL Challenge  
+**Day:** 03/20
