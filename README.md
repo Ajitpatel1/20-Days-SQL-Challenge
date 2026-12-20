@@ -77,3 +77,48 @@ These SQL concepts are useful in business reporting, customer analysis, employee
 
 **Challenge:** 20 Days SQL Challenge  
 **Day:** 03/20
+
+
+
+# Day 04 – Sorting, Limiting and Built-in Functions
+
+**SQL 20-Day Challenge | Day 04/20**
+
+## Overview
+Today, I practiced SQL sorting, limiting records, string manipulation, and numeric functions using MySQL.
+
+## Topics Covered
+- ORDER BY (ASC and DESC)
+- LIMIT
+- UPPER()
+- CHAR_LENGTH()
+- ROUND()
+- TRIM()
+
+## Practice Questions
+Solved 10 SQL queries based on:
+
+1. Sorting employees by salary.
+2. Finding the five most expensive products.
+3. Finding employees with the longest experience.
+4. Sorting customers alphabetically.
+5. Converting product names into uppercase.
+6. Counting characters in employee names.
+7. Rounding product prices to the nearest hundred.
+8. Finding the five most recent orders.
+9. Removing leading and trailing spaces.
+10. Finding the cheapest product.
+
+## Skills Practiced
+- SQL Data Sorting
+- Result Limiting
+- String Functions
+- Numeric Functions
+- Query Writing and Data Retrieval
+
+## Learning Outcome
+Improved my ability to organize query results, retrieve specific records, manipulate text, and perform numeric operations using SQL built-in functions.
+
+**Challenge Status:** Completed ✅
+
+**Next:** Day 05 – Aggregate Functions.
