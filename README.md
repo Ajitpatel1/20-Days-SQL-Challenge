@@ -122,3 +122,50 @@ Improved my ability to organize query results, retrieve specific records, manipu
 **Challenge Status:** Completed ✅
 
 **Next:** Day 05 – Aggregate Functions.
+
+
+
+# Day 05 – SQL Aggregate Functions
+
+## Overview
+Practiced SQL Aggregate Functions to perform data summarization and business analysis.
+
+## Topics Covered
+- COUNT()
+- SUM()
+- AVG()
+- MIN()
+- MAX()
+- JOIN
+- WHERE
+- Revenue Calculation After Discount
+
+## Practice Questions
+Total: 10 SQL Questions
+
+1. Count total employees.
+2. Calculate average employee salary.
+3. Find highest and lowest salaries.
+4. Count total customers.
+5. Calculate total stock quantity.
+6. Find average product price.
+7. Count total orders.
+8. Find earliest and latest order dates.
+9. Calculate total units sold.
+10. Calculate total delivered-order revenue after discount using JOIN.
+
+## Business Concepts
+- Employee salary analysis
+- Inventory stock analysis
+- Customer and order counting
+- Product sales analysis
+- Revenue calculation after discounts
+
+## Tools Used
+- MySQL
+- MySQL Workbench
+
+## Learning Outcome
+Learned how to use aggregate functions to summarize business data and calculate revenue using multiple tables and JOIN operations.
+
+**Status:** Completed ✅
