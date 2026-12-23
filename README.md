@@ -169,3 +169,67 @@ Total: 10 SQL Questions
 Learned how to use aggregate functions to summarize business data and calculate revenue using multiple tables and JOIN operations.
 
 **Status:** Completed ✅
+
+
+
+
+# Day 06 – Grouped Summaries and Group Filters
+
+## 📌 Overview
+Day 06 of my **20-Day SQL Challenge** focuses on grouped data analysis and filtering aggregated results using SQL.
+
+In this practice session, I solved 10 SQL problems using aggregate functions and grouping techniques to analyze employees, customers, orders, and products.
+
+## 🎯 Topics Covered
+
+- `GROUP BY` – Grouping records based on common values.
+- `COUNT()` – Counting records in each group.
+- `AVG()` – Calculating average values.
+- `MAX()` – Finding maximum values.
+- `SUM()` – Calculating total values.
+- `HAVING` – Filtering grouped results based on aggregate conditions.
+
+## 📝 Practice Questions
+
+| No. | Practice Task | SQL Concept |
+|---|---|---|
+| 01 | Count employees in each department | GROUP BY, COUNT() |
+| 02 | Calculate average salary per department | GROUP BY, AVG() |
+| 03 | Find highest salary in each department | GROUP BY, MAX() |
+| 04 | Count customers in each city | GROUP BY, COUNT() |
+| 05 | Count orders by order status | GROUP BY, COUNT() |
+| 06 | Count orders by sales channel | GROUP BY, COUNT() |
+| 07 | Calculate average product price per category | GROUP BY, AVG() |
+| 08 | Find departments with more than one employee | HAVING, COUNT() |
+| 09 | Find cities having at least two customers | HAVING, COUNT() |
+| 10 | Find product categories with stock exceeding 50 | HAVING, SUM() |
+
+## 🛠️ Database Tables Used
+
+- `employees`
+- `customers`
+- `orders`
+- `products`
+
+## 💡 Key Learnings
+
+- Learned how to generate grouped summaries from business datasets.
+- Practiced multiple aggregate functions.
+- Understood the difference between `WHERE` and `HAVING`.
+- Learned how to filter groups using aggregate conditions.
+- Improved SQL problem-solving and analytical thinking.
+
+## 📂 Repository Files
+
+- `Day_06_Grouped_Summaries_and_HAVING.pdf` – Practice questions and SQL solutions.
+- `README.md` – Day 06 documentation.
+
+## 🚀 Challenge Progress
+
+**Day 06 / 20 Completed**
+
+Continuing my journey toward becoming a skilled Data Analyst through consistent SQL practice and real-world business scenarios.
+
+---
+
+**#SQL #SQLChallenge #DataAnalytics #MySQL #GroupBy #Having #LearningJourney**
